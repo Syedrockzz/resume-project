@@ -1,0 +1,10 @@
+Technical Skills
+Python, RAG, Embeddings, Vector Databases, LLMs, Prompt Engineering, LangChain, FastAPI, pgvector
+
+Projects
+Enterprise Document Q&A Pipeline
+- Built retrieval-augmented generation (RAG) pipelines with document chunking, vector search, embeddings, and grounded LLM citations.
+- Evaluated retrieval hit rate and reduced hallucinations using low-temperature prompting.
+
+Education
+B.E. in Artificial Intelligence and Data Science

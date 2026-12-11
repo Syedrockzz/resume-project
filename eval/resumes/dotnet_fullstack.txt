@@ -1,0 +1,10 @@
+Technical Skills
+C#, .NET 8, ASP.NET Core, React, TypeScript, JavaScript, HTML, CSS, REST APIs, SQL Server, Entity Framework, Git
+
+Work Experience
+Software Developer at Contoso Web (2023 - 2025)
+- Built full-stack web features with React and TypeScript on the frontend and ASP.NET Core C# REST APIs on the backend.
+- Designed SQL Server schemas, wrote unit tests, and participated in architecture reviews.
+
+Education
+B.Tech in Computer Science and Engineering

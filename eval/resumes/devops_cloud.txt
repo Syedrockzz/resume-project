@@ -1,0 +1,9 @@
+Technical Skills
+Docker, Kubernetes, CI/CD, Azure, AWS, Linux, Terraform, Monitoring
+
+Work Experience
+Platform & DevOps Engineer (2023 - 2025)
+- Automated build and deployment pipelines, maintained Terraform infrastructure as code, managed Kubernetes clusters, and configured production alerting.
+
+Education
+B.Tech in Information Technology

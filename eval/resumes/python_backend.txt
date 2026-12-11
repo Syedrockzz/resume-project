@@ -1,0 +1,10 @@
+Technical Skills
+Python, FastAPI, Django, PostgreSQL, REST APIs, Docker, Git, Pytest
+
+Work Experience
+Backend Developer (2023 - 2025)
+- Owned Python backend microservices using FastAPI and Django backed by PostgreSQL.
+- Containerized API services with Docker and wrote automated integration tests.
+
+Education
+B.Sc. in Computer Science

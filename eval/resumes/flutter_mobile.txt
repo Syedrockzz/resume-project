@@ -1,0 +1,9 @@
+Technical Skills
+Flutter, Dart, React Native, Android, REST APIs, Firebase, Git
+
+Work Experience
+Mobile App Developer (2023 - 2025)
+- Built and published cross-platform mobile apps in Flutter and React Native, handled offline sync with Firebase, and wrote widget tests.
+
+Education
+B.E. in Electronics and Communication

@@ -1,0 +1,9 @@
+Technical Skills
+SQL, Excel, Power BI, Python, Data Cleaning, Reporting, Statistics
+
+Work Experience
+Junior Data Analyst (2024 - 2025)
+- Cleaned and analyzed sales datasets in SQL and Excel, built Power BI dashboards, and delivered weekly business metrics reports.
+
+Education
+B.Com with Analytics Specialization

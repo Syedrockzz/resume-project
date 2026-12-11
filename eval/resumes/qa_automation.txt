@@ -1,0 +1,9 @@
+Technical Skills
+Selenium, C#, Python, API Testing, Postman, Test Automation, CI/CD, SQL
+
+Work Experience
+QA Automation Engineer (2023 - 2025)
+- Designed and maintained automated UI and API test frameworks using Selenium, Postman, C#, and Python, integrated into CI/CD pipelines.
+
+Education
+B.Tech in Software Engineering
