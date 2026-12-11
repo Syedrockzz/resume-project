@@ -1,0 +1,12 @@
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/bin/Debug/net8.0/ResumeRag.Core.deps.json
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/bin/Debug/net8.0/ResumeRag.Core.dll
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/bin/Debug/net8.0/ResumeRag.Core.pdb
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/ResumeRag.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/ResumeRag.Core.AssemblyInfoInputs.cache
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/ResumeRag.Core.AssemblyInfo.cs
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/ResumeRag.Core.csproj.CoreCompileInputs.cache
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/ResumeRag.Core.dll
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/refint/ResumeRag.Core.dll
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/ResumeRag.Core.pdb
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/ref/ResumeRag.Core.dll
+/Users/macbookair/Documents/resume project/src/ResumeRag.Core/obj/Debug/net8.0/ResumeRa.1C385AFA.Up2Date

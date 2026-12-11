@@ -1,0 +1,9 @@
+Technical Skills
+C#, .NET, PDF, Word, Excel, Document Processing, REST APIs, Unit Testing
+
+Work Experience
+Software Engineer (2022 - 2025)
+- Developed .NET libraries and public APIs for creating, reading, and converting PDF, Word, and Excel documents with a focus on memory performance and unit tests.
+
+Education
+B.E. in Computer Science

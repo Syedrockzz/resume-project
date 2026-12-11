@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --night: #0f1238;
+  --panel: #191e52;
+  --line: #343b8f;
+  --glow: #8a97ff;
+  --star: #ffc857;
+  --ink: #eef0ff;
+  --muted: #a9afdb;
+  --ok: #6ee7b7;
+  --font: "Optima", "Candara", "Gill Sans", "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: radial-gradient(120% 90% at 75% 40%, #1c2270 0%, var(--night) 55%);
+    background-attachment: fixed;
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: 1.5;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--star);
+    outline-offset: 3px;
+  }
+}
+
+/* 3D Floating Resume Sheet Stage (from sample UI) */
+.resume-stage {
+  perspective: 1100px;
+}
+
+.resume-drop {
+  position: relative;
+  width: min(420px, 100%);
+  height: 440px;
+  display: block;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transform: rotateX(14deg) rotateY(-18deg);
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.resume-drop:hover,
+.resume-drop.over {
+  transform: rotateX(6deg) rotateY(-8deg);
+}
+
+.resume-drop.inert {
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+.resume-drop.inert .resume-hint {
+  visibility: hidden;
+}
+
+.resume-ring {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  border: 1.5px solid var(--line);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotateX(72deg);
+}
+
+.resume-ring.a {
+  width: 400px;
+  height: 400px;
+}
+
+.resume-ring.b {
+  width: 300px;
+  height: 300px;
+  border-color: var(--glow);
+  opacity: 0.6;
+}
+
+.resume-dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--star);
+  box-shadow: 0 0 18px var(--star);
+  left: 50%;
+  top: 58%;
+  animation: resume-orbit 14s linear infinite;
+}
+
+.resume-dot.two {
+  width: 10px;
+  height: 10px;
+  background: var(--glow);
+  box-shadow: 0 0 14px var(--glow);
+  animation: resume-orbit-inner 9s linear infinite reverse;
+}
+
+@keyframes resume-orbit {
+  from {
+    transform: translate(-50%, -50%) rotateX(72deg) rotate(0deg) translateX(200px) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotateX(72deg) rotate(360deg) translateX(200px) rotate(-360deg);
+  }
+}
+
+@keyframes resume-orbit-inner {
+  from {
+    transform: translate(-50%, -50%) rotateX(72deg) rotate(0deg) translateX(150px) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotateX(72deg) rotate(360deg) translateX(150px) rotate(-360deg);
+  }
+}
+
+.resume-sheet {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 220px;
+  height: 290px;
+  margin: -165px 0 0 -110px;
+  background: #f4f5ff;
+  color: #1b2060;
+  border-radius: 10px;
+  padding: 22px 20px;
+  transform: translateZ(60px);
+  box-shadow: 0 40px 60px -20px rgba(0, 0, 10, 0.7);
+  animation: resume-float 6s ease-in-out infinite;
+  transition: transform 0.35s ease;
+}
+
+.resume-drop.over .resume-sheet {
+  transform: translateZ(110px);
+}
+
+.resume-sheet i {
+  display: block;
+  height: 8px;
+  border-radius: 4px;
+  background: #c7cbf2;
+  margin-bottom: 10px;
+}
+
+.resume-sheet i.t {
+  height: 12px;
+  width: 55%;
+  background: #1b2060;
+}
+
+.resume-sheet i.s {
+  width: 35%;
+  background: #8a97ff;
+  margin-top: 18px;
+}
+
+.resume-sheet i.w {
+  width: 80%;
+}
+
+.resume-sheet i.m {
+  width: 65%;
+}
+
+@keyframes resume-float {
+  50% {
+    margin-top: -180px;
+  }
+}
+
+.reduced-motion .resume-dot,
+.reduced-motion .resume-sheet,
+.reduced-motion .step-doing-dot {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume-dot,
+  .resume-sheet,
+  .step-doing-dot {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 860px) {
+  .resume-drop {
+    height: 380px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 18, 56, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(138, 151, 255, 0.35);
+  border-radius: 9999px;
+}

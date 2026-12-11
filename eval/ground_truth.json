@@ -1,0 +1,42 @@
+[
+  {
+    "resumeFile": "resumes/dotnet_fullstack.txt",
+    "profile": "Full Stack .NET + React developer",
+    "relevantJobIds": ["J002", "J017", "J018", "J020", "J053"]
+  },
+  {
+    "resumeFile": "resumes/rag_ai_engineer.txt",
+    "profile": "AI / RAG / LLM Agent engineer",
+    "relevantJobIds": ["J012", "J038", "J047", "J054", "J004"]
+  },
+  {
+    "resumeFile": "resumes/python_backend.txt",
+    "profile": "Python FastAPI & PostgreSQL backend developer",
+    "relevantJobIds": ["J003", "J016", "J045", "J057"]
+  },
+  {
+    "resumeFile": "resumes/data_analyst.txt",
+    "profile": "SQL & Power BI data analyst",
+    "relevantJobIds": ["J006", "J026", "J027", "J055"]
+  },
+  {
+    "resumeFile": "resumes/devops_cloud.txt",
+    "profile": "Docker, Kubernetes, Terraform DevOps engineer",
+    "relevantJobIds": ["J005", "J022", "J025", "J040"]
+  },
+  {
+    "resumeFile": "resumes/dotnet_doc_processing.txt",
+    "profile": "C# .NET PDF/Word/Excel library developer",
+    "relevantJobIds": ["J001", "J009", "J021", "J036"]
+  },
+  {
+    "resumeFile": "resumes/qa_automation.txt",
+    "profile": "Selenium C#/Python QA automation & SDET",
+    "relevantJobIds": ["J008", "J041", "J046", "J051"]
+  },
+  {
+    "resumeFile": "resumes/flutter_mobile.txt",
+    "profile": "Flutter & React Native cross-platform mobile developer",
+    "relevantJobIds": ["J013", "J024", "J028", "J030"]
+  }
+]
